@@ -1,0 +1,34 @@
+# Python Engineering Lab
+
+## About
+A practical Python engineering repository
+containing daily coding exercises and implementations.
+
+## Day 01 Topics
+- Variables and Data Types
+- Conditional Statements
+- Loops
+- Functions
+- Basic Mathematical Logic
+- User Input and Output
+
+## Programs
+1. Student Profile
+2. Calculator
+3. Even or Odd
+4. Number Sign
+5. Largest of Three
+6. Multiplication Table
+7. Sum of N
+8. Factorial
+9. Prime Checker
+10. Reverse Integer
+
+## Execution
+Run any program using:
+
+python day_01/01_student_profile.py
+
+## Learning Objective
+Develop Python programming fundamentals
+and problem-solving skills.
