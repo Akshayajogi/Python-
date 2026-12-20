@@ -1,0 +1,12 @@
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+college = input("Enter college name: ")
+branch = input("Enter branch: ")
+cgpa = float(input("Enter CGPA: "))
+
+print("\n--- Student Profile ---")
+print("Name:", name)
+print("Age:", age)
+print("College:", college)
+print("Branch:", branch)
+print("CGPA:", cgpa)
